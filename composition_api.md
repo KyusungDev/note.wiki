@@ -18,8 +18,7 @@ Vue.js 3에 도입되는 컴포넌트 로직을 유연하게 구성할 수 있�
 기존의 Options API를 사용하여 여러 혼재된 논리 구조를 분리하고 재사용 가능하게 하는것이 목적입니다.  
 ![Untitled 1](https://user-images.githubusercontent.com/6733004/77392084-854f7b00-6ddd-11ea-842a-8ad2d23f791c.png)
 
-> We acknowledge the creativity of React Hooks, and it is a major source of inspiration for this proposal.  
-> 우리는 React Hooks의 창의성을 인정하며, 이 제안의 주요 영감원이다.
+> We acknowledge the creativity of React Hooks, and it is a major source of inspiration for this proposal. (우리는 React Hooks의 창의성을 인정하며, 이 제안의 주요 영감원이다.)
 
 
 ### 기본 예제
