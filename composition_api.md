@@ -1,7 +1,7 @@
 # Vue.js 3 Composition API
 
-## Vue.js 3 진행 상황
-1Q 말에 출시할 예정, 2Q 말에 최종 버전을 발표할 예정.
+## Vue.js 3 진행상황
+암스테르담 Vue.js 컨퍼런스에서 1Q 말에 출시할 예정이고, 2Q 말에 최종 버전을 발표할 예정이라고 발표했습니다.
 
 ### 중요한 변경 사항
 - Composition API
@@ -16,9 +16,7 @@
 ## Composition API
 Vue.js 3에 도입되는 컴포넌트 로직을 유연하게 구성할 수 있는 API 모음입니다.  
 기존의 Options API를 사용하여 여러 혼재된 논리 구조를 분리하고 재사용 가능하게 하는것이 목적입니다.  
-
-
-
+![Untitled 1](https://user-images.githubusercontent.com/6733004/77392084-854f7b00-6ddd-11ea-842a-8ad2d23f791c.png)
 
 > We acknowledge the creativity of React Hooks, and it is a major source of inspiration for this proposal.  
 > 우리는 React Hooks의 창의성을 인정하며, 이 제안의 주요 영감원이다.
@@ -138,7 +136,48 @@ export default {
 ```
 
 ### Lifecycle Hooks
+상태 변화에 따라 부수효과를 적용하는 것은 `watchEffect`와 `watch` API를 사용하고, 기존의 라이프 사이클 훅은 `onXXX` API 형태로 사용할 수 있습니다.
+
+
+- beforeCreate -> `use setup()`
+- created -> `use setup()`
+- beforeMount -> `onBeforeMount`
+- mounted -> `onMounted`
+- beforeUpdate -> `onBeforeUpdate`
+- updated -> `onUpdated`
+- beforeDestroy -> `onBeforeUnmount`
+- destroyed -> `onUnmounted`
+- errorCaptured -> `onErrorCaptured`
+
+__새로 추가된 항목__
+- onRenderTracked
+- onRenderTriggered
 
 
 ### 반응성 손실문제
 
+
+### 논리 추출 및 재사용
+
+
+## vue-hooks
+https://github.com/u3u/vue-hooks
+
+
+## 참고
+---
+- https://vue-composition-api-rfc.netlify.com/api.html#setup
+- https://velog.io/@bluestragglr/Vue3-%EB%AC%B4%EC%97%87%EC%9D%B4-%EB%B0%94%EB%80%8C%EB%82%98%EC%9A%94
+- https://codevkr.tistory.com/102
+- https://chodragon9.github.io/blog/composition-api-rfc-summary/#composition-api%EB%9E%80
+https://labs.thisdot.co/blog/vue-3-composition-api-do-you-really-need-it
+
+리액트와 비교
+- https://blog.logrocket.com/how-to-build-applications-with-vues-composition-api/
+- https://dev.to/voluntadpear/comparing-react-hooks-with-vue-composition-api-4b32
+
+암스테르담 2020
+- https://marc.dev/blog/vue-js-amsterdam-2020
+
+Vue3 소개
+- https://velog.io/@bluestragglr/Vue3-%EB%AC%B4%EC%97%87%EC%9D%B4-%EB%B0%94%EB%80%8C%EB%82%98%EC%9A%94
