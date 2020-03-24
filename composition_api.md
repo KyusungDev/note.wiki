@@ -13,7 +13,7 @@
 
 > [Vue.js Conference - Amsterdam 2020](https://marc.dev/blog/vue-js-amsterdam-2020)
 
-## Composition API
+## Composition API (현재 [v0.5.0](https://github.com/vuejs/composition-api))
 Vue.js 3에 도입되는 컴포넌트 로직을 유연하게 구성할 수 있는 API 모음입니다.  
 기존의 Options API를 사용하여 여러 혼재된 논리 구조를 분리하고 재사용 가능하게 하는것이 목적입니다.  
 ![Untitled 1](https://user-images.githubusercontent.com/6733004/77392084-854f7b00-6ddd-11ea-842a-8ad2d23f791c.png)
@@ -165,6 +165,7 @@ https://github.com/u3u/vue-hooks
 
 ## 참고
 ---
+- https://github.com/vuejs/composition-api
 - https://vue-composition-api-rfc.netlify.com/api.html#setup
 - https://velog.io/@bluestragglr/Vue3-%EB%AC%B4%EC%97%87%EC%9D%B4-%EB%B0%94%EB%80%8C%EB%82%98%EC%9A%94
 - https://codevkr.tistory.com/102
