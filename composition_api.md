@@ -160,10 +160,8 @@ __새로 추가된 항목__
 
 
 ## vue-hooks
+재사용 로직을 분리하여 모아놓은 vue-hooks 라이브러리  
 https://github.com/u3u/vue-hooks
-
-## 리액트와 차이점
-
 
 ## 참고
 - https://github.com/vuejs/composition-api
