@@ -162,6 +162,8 @@ __새로 추가된 항목__
 ## vue-hooks
 https://github.com/u3u/vue-hooks
 
+## 리액트와 차이점
+
 
 ## 참고
 ---
@@ -170,7 +172,7 @@ https://github.com/u3u/vue-hooks
 - https://velog.io/@bluestragglr/Vue3-%EB%AC%B4%EC%97%87%EC%9D%B4-%EB%B0%94%EB%80%8C%EB%82%98%EC%9A%94
 - https://codevkr.tistory.com/102
 - https://chodragon9.github.io/blog/composition-api-rfc-summary/#composition-api%EB%9E%80
-https://labs.thisdot.co/blog/vue-3-composition-api-do-you-really-need-it
+- https://labs.thisdot.co/blog/vue-3-composition-api-do-you-really-need-it
 
 리액트와 비교
 - https://blog.logrocket.com/how-to-build-applications-with-vues-composition-api/
